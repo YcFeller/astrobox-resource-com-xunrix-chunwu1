@@ -1,0 +1,59 @@
+{
+  "item": {
+    "id": "com.xunrix.chunwu1",
+    "restype": "quick_app",
+    "name": "我的青春恋爱物语在游戏中也果然有问题",
+    "description": "《我的青春恋爱物语在游戏中也果然有问题》Vela 端第一部移植版\n\n★ 限时特价：原价 3.99 元，现价 0.00 元！第一部免费游玩~\n\n支持设备：小米手环9Pro、10Pro、RedMiWatch5/6。其他设备可尝试安装但是暂未进行深度适配可能出现一些神秘问题。\n\n◆ 移植特性\n・完整收录第一部剧情，包含 13,773 条对白、15 个结局、134 张 CG。\n・保留原作多角色攻略路线、地图探索、话题卡牌及剧情分支系统。\n・独立 CG 画廊与结局收集系统，随剧情推进逐步解锁。\n・12 个手动存档位＋1 个自动存档位，支持断点续读、剧情回顾与回退。\n・支持打字机动画、自动播放、已读快进、隐藏对话框。\n・支持横竖屏切换，文字大小、播放速度、动画效果等自由调节。\n・全部资源内置，无需额外导入，完全离线游玩。\n\n◆ 作品简介\n《我的青春恋爱物语在游戏中也果然有问题》中文版，Vela 腕上移植。原作 MAGES. / 5pb.，改编自渡航创作的轻小说《我的青春恋爱物语果然有问题。》。\n\n原本打算独自享受暑假的比企谷八幡，却在平冢静老师的安排下，被迫参加了名为「志愿者活动」的青春活动。从林间合宿到烟花大会，与雪之下雪乃、由比滨结衣等人共同度过的夏天，也逐渐偏离了他原本的计划。不同的选择将通往不同的未来，体验动画中未曾展开的另一种青春。\n\n◆ 版本说明\n受穿戴设备性能及存储限制，部分演出经过轻量化处理，暂不包含语音、背景音乐及 OP/ED 视频。\n本作移植端使用了寻日穿戴自研的视觉小说框架\"旬日\"，有任何问题可直接群内反馈！\n\n◆ 版权说明\n原著：渡航／小学馆\n游戏制作：MAGES. / 5pb.\n汉化：春物氮气卖鹅汉化组\nRen’Py 移植：RetroDnix\nVela 端移植：YcFeller（寻日穿戴）\n\n◆ 免责声明\n本资源为《我的青春恋爱物语在游戏中也果然有问题》的非官方移植版本，仅供个人学习交流使用。原作版权及相关知识产权均归各自权利人所有。本移植与原作官方、AstroBox、小米及其他设备厂商无关。\n\n关于收费：项目收取的费用，仅用于分摊内容整理、移植开发、运行维护、设备适配及第三方人工智能服务等实际支出。该费用不代表原作商品售价，不包含原作购买资格、正版授权或商业发行许可，亦不构成对原作内容的销售或再授权。请支持原作正版。如相关权利人认为本项目中的某项内容侵犯其合法权益，请通过 QQ交流群：758279876 联系作者。",
+    "preview": [
+      "media/02-夏日剧情.webp",
+      "media/03-话题与地图.webp",
+      "media/04-CG画廊.webp",
+      "media/05-存档与回顾.webp",
+      "media/06-腕上阅读.webp",
+      "media/07-免责声明.webp"
+    ],
+    "icon": "media/chunwuLogo.webp",
+    "cover": "media/01-封面.webp",
+    "author": [
+      {
+        "name": "ycfeller",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [
+    {
+      "title": "官网信息",
+      "url": "https://wear.xunrix.com/",
+      "icon": "house-simple"
+    }
+  ],
+  "downloads": {
+    "xmrw5": {
+      "version": "1.0.1",
+      "file_name": "downloads/com.xunrix.chunwu1.release.1.0.1.rpk",
+      "versionCode": 10001
+    },
+    "xmrw5xring": {
+      "version": "1.0.1",
+      "file_name": "downloads/com.xunrix.chunwu1.release.1.0.1.rpk",
+      "versionCode": 10001
+    },
+    "xmrw6": {
+      "version": "1.0.1",
+      "file_name": "downloads/com.xunrix.chunwu1.release.1.0.1.rpk",
+      "versionCode": 10001
+    },
+    "xmb10p": {
+      "version": "1.0.1",
+      "file_name": "downloads/com.xunrix.chunwu1.release.1.0.1.rpk",
+      "versionCode": 10001
+    },
+    "xmb9p": {
+      "version": "1.0.1",
+      "file_name": "downloads/com.xunrix.chunwu1.release.1.0.1.rpk",
+      "versionCode": 10001
+    }
+  },
+  "ext": {}
+}
