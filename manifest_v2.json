@@ -31,10 +31,14 @@
   ],
   "downloads": {
     "xmrw5": {
-      "version": "1.0.2",
-      "file_name": "downloads/com.xunrix.chunwu1.release.1.0.2.rpk",
-      "versionCode": 10002,
+      "version": "1.0.3",
+      "file_name": "downloads/com.xunrix.chunwu1.release.1.0.3.rpk",
+      "versionCode": 10003,
       "updatelogs": [
+        {
+          "version": "1.0.3",
+          "content": "修复小米手环9Pro的异常问题"
+        },
         {
           "version": "1.0.2",
           "content": "修复部分设备图片显示异常问题\n优化包体大小设计"
@@ -42,10 +46,14 @@
       ]
     },
     "xmrw5xring": {
-      "version": "1.0.2",
-      "file_name": "downloads/com.xunrix.chunwu1.release.1.0.2.rpk",
-      "versionCode": 10002,
+      "version": "1.0.3",
+      "file_name": "downloads/com.xunrix.chunwu1.release.1.0.3.rpk",
+      "versionCode": 10003,
       "updatelogs": [
+        {
+          "version": "1.0.3",
+          "content": "修复小米手环9Pro的异常问题"
+        },
         {
           "version": "1.0.2",
           "content": "修复部分设备图片显示异常问题\n优化包体大小设计"
@@ -53,10 +61,14 @@
       ]
     },
     "xmrw6": {
-      "version": "1.0.2",
-      "file_name": "downloads/com.xunrix.chunwu1.release.1.0.2.rpk",
-      "versionCode": 10002,
+      "version": "1.0.3",
+      "file_name": "downloads/com.xunrix.chunwu1.release.1.0.3.rpk",
+      "versionCode": 10003,
       "updatelogs": [
+        {
+          "version": "1.0.3",
+          "content": "修复小米手环9Pro的异常问题"
+        },
         {
           "version": "1.0.2",
           "content": "修复部分设备图片显示异常问题\n优化包体大小设计"
@@ -64,10 +76,14 @@
       ]
     },
     "xmb10p": {
-      "version": "1.0.2",
-      "file_name": "downloads/com.xunrix.chunwu1.release.1.0.2.rpk",
-      "versionCode": 10002,
+      "version": "1.0.3",
+      "file_name": "downloads/com.xunrix.chunwu1.release.1.0.3.rpk",
+      "versionCode": 10003,
       "updatelogs": [
+        {
+          "version": "1.0.3",
+          "content": "修复小米手环9Pro的异常问题"
+        },
         {
           "version": "1.0.2",
           "content": "修复部分设备图片显示异常问题\n优化包体大小设计"
@@ -75,10 +91,14 @@
       ]
     },
     "xmb9p": {
-      "version": "1.0.2",
-      "file_name": "downloads/com.xunrix.chunwu1.release.1.0.2.rpk",
-      "versionCode": 10002,
+      "version": "1.0.3",
+      "file_name": "downloads/com.xunrix.chunwu1.release.1.0.3.rpk",
+      "versionCode": 10003,
       "updatelogs": [
+        {
+          "version": "1.0.3",
+          "content": "修复小米手环9Pro的异常问题"
+        },
         {
           "version": "1.0.2",
           "content": "修复部分设备图片显示异常问题\n优化包体大小设计"
