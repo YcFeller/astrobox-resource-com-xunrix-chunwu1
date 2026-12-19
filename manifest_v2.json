@@ -30,29 +30,59 @@
   ],
   "downloads": {
     "xmrw5": {
-      "version": "1.0.1",
-      "file_name": "downloads/com.xunrix.chunwu1.release.1.0.1.rpk",
-      "versionCode": 10001
+      "version": "1.0.2",
+      "file_name": "downloads/com.xunrix.chunwu1.release.1.0.2.rpk",
+      "versionCode": 10002,
+      "updatelogs": [
+        {
+          "version": "1.0.2",
+          "content": "修复部分设备图片显示异常问题\n优化包体大小设计"
+        }
+      ]
     },
     "xmrw5xring": {
-      "version": "1.0.1",
-      "file_name": "downloads/com.xunrix.chunwu1.release.1.0.1.rpk",
-      "versionCode": 10001
+      "version": "1.0.2",
+      "file_name": "downloads/com.xunrix.chunwu1.release.1.0.2.rpk",
+      "versionCode": 10002,
+      "updatelogs": [
+        {
+          "version": "1.0.2",
+          "content": "修复部分设备图片显示异常问题\n优化包体大小设计"
+        }
+      ]
     },
     "xmrw6": {
-      "version": "1.0.1",
-      "file_name": "downloads/com.xunrix.chunwu1.release.1.0.1.rpk",
-      "versionCode": 10001
+      "version": "1.0.2",
+      "file_name": "downloads/com.xunrix.chunwu1.release.1.0.2.rpk",
+      "versionCode": 10002,
+      "updatelogs": [
+        {
+          "version": "1.0.2",
+          "content": "修复部分设备图片显示异常问题\n优化包体大小设计"
+        }
+      ]
     },
     "xmb10p": {
-      "version": "1.0.1",
-      "file_name": "downloads/com.xunrix.chunwu1.release.1.0.1.rpk",
-      "versionCode": 10001
+      "version": "1.0.2",
+      "file_name": "downloads/com.xunrix.chunwu1.release.1.0.2.rpk",
+      "versionCode": 10002,
+      "updatelogs": [
+        {
+          "version": "1.0.2",
+          "content": "修复部分设备图片显示异常问题\n优化包体大小设计"
+        }
+      ]
     },
     "xmb9p": {
-      "version": "1.0.1",
-      "file_name": "downloads/com.xunrix.chunwu1.release.1.0.1.rpk",
-      "versionCode": 10001
+      "version": "1.0.2",
+      "file_name": "downloads/com.xunrix.chunwu1.release.1.0.2.rpk",
+      "versionCode": 10002,
+      "updatelogs": [
+        {
+          "version": "1.0.2",
+          "content": "修复部分设备图片显示异常问题\n优化包体大小设计"
+        }
+      ]
     }
   },
   "ext": {}
