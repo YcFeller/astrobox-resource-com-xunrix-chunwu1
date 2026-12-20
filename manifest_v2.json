@@ -31,10 +31,14 @@
   ],
   "downloads": {
     "xmrw5": {
-      "version": "1.0.3",
-      "file_name": "downloads/com.xunrix.chunwu1.release.1.0.3.rpk",
-      "versionCode": 10003,
+      "version": "1.0.4",
+      "file_name": "downloads/com.xunrix.chunwu1.release.1.0.4.rpk",
+      "versionCode": 10004,
       "updatelogs": [
+        {
+          "version": "1.0.4",
+          "content": "修复部分设备无法退出的致命问题"
+        },
         {
           "version": "1.0.3",
           "content": "修复小米手环9Pro的异常问题"
@@ -46,10 +50,14 @@
       ]
     },
     "xmrw5xring": {
-      "version": "1.0.3",
-      "file_name": "downloads/com.xunrix.chunwu1.release.1.0.3.rpk",
-      "versionCode": 10003,
+      "version": "1.0.4",
+      "file_name": "downloads/com.xunrix.chunwu1.release.1.0.4.rpk",
+      "versionCode": 10004,
       "updatelogs": [
+        {
+          "version": "1.0.4",
+          "content": "修复部分设备无法退出的致命问题"
+        },
         {
           "version": "1.0.3",
           "content": "修复小米手环9Pro的异常问题"
@@ -61,10 +69,14 @@
       ]
     },
     "xmrw6": {
-      "version": "1.0.3",
-      "file_name": "downloads/com.xunrix.chunwu1.release.1.0.3.rpk",
-      "versionCode": 10003,
+      "version": "1.0.4",
+      "file_name": "downloads/com.xunrix.chunwu1.release.1.0.4.rpk",
+      "versionCode": 10004,
       "updatelogs": [
+        {
+          "version": "1.0.4",
+          "content": "修复部分设备无法退出的致命问题"
+        },
         {
           "version": "1.0.3",
           "content": "修复小米手环9Pro的异常问题"
@@ -76,10 +88,14 @@
       ]
     },
     "xmb10p": {
-      "version": "1.0.3",
-      "file_name": "downloads/com.xunrix.chunwu1.release.1.0.3.rpk",
-      "versionCode": 10003,
+      "version": "1.0.4",
+      "file_name": "downloads/com.xunrix.chunwu1.release.1.0.4.rpk",
+      "versionCode": 10004,
       "updatelogs": [
+        {
+          "version": "1.0.4",
+          "content": "修复部分设备无法退出的致命问题"
+        },
         {
           "version": "1.0.3",
           "content": "修复小米手环9Pro的异常问题"
@@ -91,10 +107,14 @@
       ]
     },
     "xmb9p": {
-      "version": "1.0.3",
-      "file_name": "downloads/com.xunrix.chunwu1.release.1.0.3.rpk",
-      "versionCode": 10003,
+      "version": "1.0.4",
+      "file_name": "downloads/com.xunrix.chunwu1.release.1.0.4.rpk",
+      "versionCode": 10004,
       "updatelogs": [
+        {
+          "version": "1.0.4",
+          "content": "修复部分设备无法退出的致命问题"
+        },
         {
           "version": "1.0.3",
           "content": "修复小米手环9Pro的异常问题"
